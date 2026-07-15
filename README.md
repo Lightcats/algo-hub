@@ -3,6 +3,10 @@
 > Author: Lightcat
 >
 > 算法学习与刷题仓库 | Algorithm Practice Repository
+>
+> **主仓库** （Main）：[GitHub](https://github.com/Lightcats/algo-hub)  
+>
+> **国内镜像** （Mirror）：[Gitee](https://gitee.com/lightcats/algo-hub) 
 
 ## 简介
 
