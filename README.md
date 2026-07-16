@@ -10,16 +10,22 @@
 
 ## 简介
 
-本仓库用于存放 **日常算法刷题** 和 **各平台算法比赛** 所写的 **题解代码** 以及 **详细的算法思路分析** 。
+本仓库用于存放 **日常算法学习** 和 **各平台算法比赛** 所写的 **题解代码** 以及 **算法思路分析** 。
 
-覆盖许多算法平台：
+**concepts：** 日常算法学习记录
 
-- LeetCode（力扣）
-- Luogu（洛谷）
-- Atcoder
-- Codeforces
+**practices：** 各平台算法题目+解析+代码
 
-内容持续更新（有空就更新）。
+- 覆盖许多算法平台：
+
+  - Atcoder
+  - Codeforces
+  - LeetCode（力扣）
+
+  - Luogu（洛谷）
+
+
+**内容持续更新（有空就更新）。** 
 
 **各题的完整题目，思路分析与AC代码都在对应题目文件夹中的 README.md 里。**
 
@@ -27,12 +33,14 @@
 
 ```text
 algo-hub/
-├── leetcode/
-│   ├── problemset/ # 题目集
-│   └── contest/    # 竞赛
-├── luogu/
-├── atcoder/
-├── codeforces/
+├── concepts/
+│
+├── practices/
+│   ├── atcoder/
+│   ├── codeforces/
+│   ├── leetcode/
+│   └── luogu/
+│
 └── README.md
 ```
 
@@ -47,3 +55,4 @@ algo-hub/
 - 邮箱：3994975759@qq.com
 
 如有问题或有更好的思路，欢迎交流
+
